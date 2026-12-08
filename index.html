@@ -60,7 +60,7 @@
   isHome: true,
   isHighlightShrink: false,
   isToc: false,
-  postUpdate: '2026-12-05 13:07:41',
+  postUpdate: '2026-12-08 12:10:57',
   postMainColor: '',
 }</script><noscript><style type="text/css">
   #nav {
@@ -388,7 +388,7 @@ if (true) {
         skillShare
       </a>
     </div>
-    </div><div class="category-bar-next" id="category-bar-next" onclick="anzhiyu.scrollCategoryBarToRight()"><i class="anzhiyufont anzhiyu-icon-angle-double-right"></i></div><a class="catalog-more" href="/categories/">更多</a></div></div></div><div class="recent-post-item lastestpost-item" onclick="pjax.loadUrl('/2026/12/05/Quick%20Start/')"><div class="recent-post-info no-cover"><div class="recent-post-info-top"><div class="recent-post-info-top-tips"><span class="newPost">New</span><a class="unvisited-post" href="/2026/12/05/Quick%20Start/" title="Quick Start">Unread</a></div><a class="article-title" href="/2026/12/05/Quick%20Start/" title="Quick Start">Quick Start</a></div><div class="article-meta-wrap"><span class="post-meta-date"><i class="anzhiyufont anzhiyu-icon-calendar-days" style="font-size: 15px; display:none"></i><span class="article-meta-label">Created</span><time datetime="2026-12-05T13:06:57.941Z" title="Created 2026-12-05 13:06:57" time="2026-12-05 13:06:57">2026-12-05</time><time class="time_hidden" datetime="2026-12-05T13:06:57.941Z" title="Updated 2026-12-05 13:06:57" time="2026-12-05 13:06:57">2026-12-05</time></span></div><div class="content">Quick Start
+    </div><div class="category-bar-next" id="category-bar-next" onclick="anzhiyu.scrollCategoryBarToRight()"><i class="anzhiyufont anzhiyu-icon-angle-double-right"></i></div><a class="catalog-more" href="/categories/">更多</a></div></div></div><div class="recent-post-item lastestpost-item" onclick="pjax.loadUrl('/2026/12/08/Quick%20Start/')"><div class="recent-post-info no-cover"><div class="recent-post-info-top"><div class="recent-post-info-top-tips"><span class="newPost">New</span><a class="unvisited-post" href="/2026/12/08/Quick%20Start/" title="Quick Start">Unread</a></div><a class="article-title" href="/2026/12/08/Quick%20Start/" title="Quick Start">Quick Start</a></div><div class="article-meta-wrap"><span class="post-meta-date"><i class="anzhiyufont anzhiyu-icon-calendar-days" style="font-size: 15px; display:none"></i><span class="article-meta-label">Created</span><time datetime="2026-12-08T12:10:21.960Z" title="Created 2026-12-08 12:10:21" time="2026-12-08 12:10:21">2026-12-08</time><time class="time_hidden" datetime="2026-12-08T12:10:21.960Z" title="Updated 2026-12-08 12:10:21" time="2026-12-08 12:10:21">2026-12-08</time></span></div><div class="content">Quick Start
 新建博文命令
 1hexo new 这是一篇新的博文
 More info: Writing
@@ -416,7 +416,21 @@ update 触发器, delete 触发器. 使用
 OLD 和 NEW
 关键字来引用触发器中发生变化的记录内容 
 
-</div></div></div><div class="recent-post-item" onclick="pjax.loadUrl('/2026/12/01/11%20-%20MySQL%E7%9A%84%E7%B4%A2%E5%BC%95/')"><div class="recent-post-info no-cover"><div class="recent-post-info-top"><div class="recent-post-info-top-tips"><div class="article-categories-original">DMS - Database Management Systems</div><a class="unvisited-post" href="/2026/12/01/11%20-%20MySQL%E7%9A%84%E7%B4%A2%E5%BC%95/" title="11 - MySQL的索引">Unread</a></div><a class="article-title" href="/2026/12/01/11%20-%20MySQL%E7%9A%84%E7%B4%A2%E5%BC%95/" title="11 - MySQL的索引">11 - MySQL的索引</a></div><div class="article-meta-wrap"><span class="post-meta-date"><i class="anzhiyufont anzhiyu-icon-calendar-days" style="font-size: 15px; display:none"></i><span class="article-meta-label">Created</span><time datetime="2026-12-01T22:47:36.000Z" title="Created 2026-12-01 22:47:36" time="2026-12-01 22:47:36">2026-12-01</time><time class="time_hidden" datetime="2026-12-01T22:47:36.000Z" title="Updated 2026-12-01 22:47:36" time="2026-12-01 22:47:36">2026-12-01</time></span></div><div class="content">没有索引可能会有一些什么问题?
+行级触发器和语句级触发器
+
+MySQL 只支持行级触发器, 不支持语句级触发器
+
+
+行级触发器: 当对表中的每一行进行 insert, update, delete 操作时候,
+行级触发器都会被触发. 如果一个 update 语句影响了多行,
+那就会被触发多次
+语句级触发器: 在整个 insert, update, delete 语句执行时只触发一次,
+不论这一句影响了多少行, 语句级触发器只在语句开始或者结束时触发一次.
+语句级触发器主要用于实现一些全局性的操作, 比如数据的同步,
+数据清理等
+
+语法
+– 创建 1234 ...</div></div></div><div class="recent-post-item" onclick="pjax.loadUrl('/2026/12/01/11%20-%20MySQL%E7%9A%84%E7%B4%A2%E5%BC%95/')"><div class="recent-post-info no-cover"><div class="recent-post-info-top"><div class="recent-post-info-top-tips"><div class="article-categories-original">DMS - Database Management Systems</div><a class="unvisited-post" href="/2026/12/01/11%20-%20MySQL%E7%9A%84%E7%B4%A2%E5%BC%95/" title="11 - MySQL的索引">Unread</a></div><a class="article-title" href="/2026/12/01/11%20-%20MySQL%E7%9A%84%E7%B4%A2%E5%BC%95/" title="11 - MySQL的索引">11 - MySQL的索引</a></div><div class="article-meta-wrap"><span class="post-meta-date"><i class="anzhiyufont anzhiyu-icon-calendar-days" style="font-size: 15px; display:none"></i><span class="article-meta-label">Created</span><time datetime="2026-12-01T22:47:36.000Z" title="Created 2026-12-01 22:47:36" time="2026-12-01 22:47:36">2026-12-01</time><time class="time_hidden" datetime="2026-12-01T22:47:36.000Z" title="Updated 2026-12-01 22:47:36" time="2026-12-01 22:47:36">2026-12-01</time></span></div><div class="content">没有索引可能会有一些什么问题?
 索引: 提高数据库性能, 索引是物美价廉的东西了. 不用加内存, 不用改程序,
 不用调用 sql, 只要执行正确的 create index
 查询速度就可能提高成百上千倍
