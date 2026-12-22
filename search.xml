@@ -5,8 +5,8 @@
     
     <entry>
       <title>Quick Start</title>
-      <link href="/2026/12/08/Quick%20Start/"/>
-      <url>/2026/12/08/Quick%20Start/</url>
+      <link href="/2026/12/22/Quick%20Start/"/>
+      <url>/2026/12/22/Quick%20Start/</url>
       
         <content type="html"><![CDATA[<h2 id="quick-start">Quick Start</h2><h3 id="新建博文命令">新建博文命令</h3><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">hexo new 这是一篇新的博文</span><br></pre></td></tr></table></figure><p>More info: <a href="https://hexo.io/docs/writing.html">Writing</a></p><h3 id="新建标签页命令">新建标签页命令</h3><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">hexo new page 新建的标签页</span><br></pre></td></tr></table></figure><p>More info: <a href="https://hexo.io/docs/writing.html">Writing</a></p><h3 id="本地预览">本地预览</h3><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">hexo cl &amp;&amp; hexo s</span><br></pre></td></tr></table></figure><p>More info: <a href="https://hexo.io/docs/server.html">Server</a></p><h3 id="推送更新上线">推送更新上线</h3><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">hexo cl &amp;&amp; hexo g &amp;&amp; hexo d</span><br></pre></td></tr></table></figure><p>More info: <a href="https://hexo.io/docs/generating.html">Generating</a></p><p>More info: <a href="https://hexo.io/docs/one-command-deployment.html">Deployment</a></p><p>指导文档 <a class="btn-anzhiyu " href="https://butterfly.js.org/posts/ceeb73f/#%E8%A9%95%E8%AB%96" title="文档"><i class="far fa-hand-point-right"></i><span>文档</span></a></p>]]></content>
       
@@ -401,7 +401,7 @@
       <link href="/2026/11/05/My%20DBMS%203%20-%20%E5%A4%9A%E5%80%BC%E5%B1%9E%E6%80%A7/"/>
       <url>/2026/11/05/My%20DBMS%203%20-%20%E5%A4%9A%E5%80%BC%E5%B1%9E%E6%80%A7/</url>
       
-        <content type="html"><![CDATA[<h1 id="多值属性-multivalued-attribute">多值属性 MultivaluedAttribute</h1><p>假设我们要记录学生的电话号码:</p><table><thead><tr><th>学生</th><th>电话号码</th></tr></thead><tbody><tr><td>小林</td><td>13800000001、13900000002</td></tr><tr><td>小陈</td><td>13700000003</td></tr><tr><td></td><td></td></tr></tbody></table><p>小林有两个电话号码。如果我们希望都记录下来，那么对于“电话号码”这个属性，<strong>同一个学生可以有多个值</strong></p><p>这就叫<strong>多值属性</strong></p><p>多值属性用双椭圆表示</p><p>于是我们的 ER 图就可以变成这样了</p><p><img src="https://img.sarzn.xyz:56081/2026/11/05/f425d6ba1d363005649862b052a8020b054de3058502eee31c6811898d5356e6.png" alt="Pasted image 20261105204950" loading="lazy" style="display:block;margin:1em auto;max-width:100%;height:auto;"></p><hr><h1 id="总结">总结</h1><p><strong>多值属性</strong>：同一个实体可以在该属性上具有多个值。</p><ul><li>ER 图符号：双椭圆</li></ul>]]></content>
+        <content type="html"><![CDATA[<h1 id="多值属性-multi-valued-attribute">多值属性 Multi-valuedAttribute</h1><p>假设我们要记录学生的电话号码:</p><table><thead><tr><th>学生</th><th>电话号码</th></tr></thead><tbody><tr><td>小林</td><td>13800000001、13900000002</td></tr><tr><td>小陈</td><td>13700000003</td></tr><tr><td></td><td></td></tr></tbody></table><p>小林有两个电话号码。如果我们希望都记录下来，那么对于“电话号码”这个属性，<strong>同一个学生可以有多个值</strong></p><p>这就叫<strong>多值属性</strong></p><p>多值属性用双椭圆表示</p><p>于是我们的 ER 图就可以变成这样了</p><p><img src="https://img.sarzn.xyz:56081/2026/11/05/f425d6ba1d363005649862b052a8020b054de3058502eee31c6811898d5356e6.png" alt="Pasted image 20261105204950" loading="lazy" style="display:block;margin:1em auto;max-width:100%;height:auto;"></p><hr><h1 id="总结">总结</h1><p><strong>多值属性</strong>：同一个实体可以在该属性上具有多个值。</p><ul><li>ER 图符号：双椭圆</li></ul>]]></content>
       
       
       <categories>
