@@ -682,25 +682,6 @@
     
     
     <entry>
-      <title>00 - Assessment</title>
-      <link href="/2026/09/07/00%20-%20Assessment/"/>
-      <url>/2026/09/07/00%20-%20Assessment/</url>
-      
-        <content type="html"><![CDATA[<p>•Instructor: Dr. Zhiyuan Li,</p><p>•Email: <a href="mailto:goliathli@bnbu.edu.cn">goliathli@bnbu.edu.cn</a>,</p><p>•Office: T3-502-R6</p><p>•TA1: Mr. Jingxiong Wang,</p><p>•Email: <a href="mailto:jingxiongwang@bnbu.edu.cn">jingxiongwang@bnbu.edu.cn</a>,</p><p>•Office: T3-502-R26-H14</p><p>TA2: Mr. Yuejun Tan</p><h1 id="teaching-staff">Teaching Staff</h1><hr><h2 id="instructor-dr.-zhiyuan-li">Instructor: Dr. Zhiyuan Li</h2><ul><li>Office: T3-502-R6</li><li>Email: goliathli@bnbu.edu.cn</li></ul><hr><h2 id="ta-mr.-jingxiong-wang">TA: Mr. Jingxiong Wang</h2><ul><li>Office: T3-502-R26-H14</li><li>Email: jingxiongwang@bnbu.edu.cn</li></ul><hr><h2 id="ta-mr.-yuejun-tan">TA: Mr. Yuejun Tan</h2><ul><li>Office:  </li><li>Email:</li></ul>]]></content>
-      
-      
-      <categories>
-          
-          <category> CO - Computer Organization </category>
-          
-      </categories>
-      
-      
-    </entry>
-    
-    
-    
-    <entry>
       <title>Lab 01 - Resursion 递归</title>
       <link href="/2026/09/03/Lab%2001%20-%20Resursion%20%E9%80%92%E5%BD%92/"/>
       <url>/2026/09/03/Lab%2001%20-%20Resursion%20%E9%80%92%E5%BD%92/</url>
@@ -733,6 +714,31 @@
           
       </categories>
       
+      
+    </entry>
+    
+    
+    
+    <entry>
+      <title>00 - Assessment</title>
+      <link href="/2026/09/03/00%20-%20Assessment/"/>
+      <url>/2026/09/03/00%20-%20Assessment/</url>
+      
+        <content type="html"><![CDATA[<h1 id="teaching-staff">Teaching Staff</h1><hr><h2 id="instructor-dr.-zhi-wen-luo">Instructor: Dr. Zhi wen LUO</h2><ul><li>Office: T3-602-R1</li><li>Email: zhiwenluo@bnbu.edu.cn</li></ul><hr><h2 id="ta-zhang-wen-chuan">TA: ZHANG Wen chuan</h2><ul><li>Office:</li><li>Email: t330201704@mail.bnbu.edu.cn</li></ul><hr><p>3 Assignment 10% Midterm 20% Lab 10% Group project 20% Final Exam40%</p><table><colgroup><col style="width: 5%"><col style="width: 33%"><col style="width: 23%"><col style="width: 38%"></colgroup><thead><tr><th>Week</th><th>Lecture</th><th>Readings</th><th>Lab</th></tr></thead><tbody><tr><td>1</td><td>1. Introduction</td><td>Chap. 1</td><td>1. XAMPP</td></tr><tr><td>2</td><td>2. Basic ER model</td><td>Chap. 6.1-3, 6.5</td><td>2. Basic Query</td></tr><tr><td>3</td><td>3. ER Constraints</td><td>Chap. 6.4</td><td>3. Cross Table Queries</td></tr><tr><td>4</td><td>4. Extended ER</td><td>Chap. 6.5.3, 6.8</td><td>4. Join</td></tr><tr><td>5</td><td>5. ER Design Issues</td><td>Chap. 6.9</td><td>5. Aggregation</td></tr><tr><td>6</td><td>6. Relational Model</td><td>Chap. 2.1-4, 6.8.6</td><td>6. Data Definition</td></tr><tr><td>7</td><td>7. Exercises</td><td>-</td><td>7. Data Modification</td></tr><tr><td>8</td><td>Reading Week</td><td></td><td></td></tr><tr><td>9</td><td>8. Design Purpose</td><td>Chap. 7.1</td><td>8. Null Values &amp; Subquery 1</td></tr><tr><td>10</td><td>9. Functional Dependencies</td><td>Chap. 7.4</td><td>9. Set Operations &amp; Subquery 2</td></tr><tr><td>11</td><td>10. BCNF</td><td>Chap. 7.3, 7.5</td><td>10. Correlation</td></tr><tr><td>12</td><td>11. 3NF</td><td>Chap. 7.3, 7.5</td><td>11. Foreign key &amp; Triggers</td></tr><tr><td>13</td><td>12. MVDs (Optional)</td><td>Chap. 7.6</td><td>12. Constraints</td></tr><tr><td>14</td><td>13. XML Database</td><td>Chap. 30</td><td>13. Triggers</td></tr><tr><td>15</td><td>Project Presentation</td><td></td><td></td></tr></tbody></table>]]></content>
+      
+      
+      <categories>
+          
+          <category> 学习记录 </category>
+          
+      </categories>
+      
+      
+        <tags>
+            
+            <tag> 数模学习记录 </tag>
+            
+        </tags>
       
     </entry>
     
