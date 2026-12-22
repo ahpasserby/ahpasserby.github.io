@@ -382,7 +382,7 @@
       <link href="/2026/11/05/My%20DBMS%204%20-%20%E5%A4%8D%E5%90%88%E5%B1%9E%E6%80%A7/"/>
       <url>/2026/11/05/My%20DBMS%204%20-%20%E5%A4%8D%E5%90%88%E5%B1%9E%E6%80%A7/</url>
       
-        <content type="html"><![CDATA[<h1 id="复合属性-composite-attribute">复合属性 Composite Attribute</h1><p>假设我们还要记录学生的地址:</p><p>如果我们按照按省、市、区分别查询，那么我们可以把“地址”拆成三个部分:</p><p><strong>地址是一个属性, 但是它内部还有可以分别使用的组成部分</strong>这样的属性就叫复合属性</p><p>复合属性和多值属性的区别</p><ul><li><strong>复合属性</strong>：填写一个地址时，要分别填写省、市、区。它们合起来描述<strong>同一个地址</strong>。</li><li><strong>多值属性</strong>：填写电话号码时，可以填写号码 A、号码B。它们是<strong>两个完整的电话号码</strong></li></ul><p>在 ER 图中复合属性是通过一个椭圆连接各组成部分的椭圆来表示的</p><p><img src="https://img.sarzn.xyz:56081/2026/11/24/8c0ab063611bc5f686d54577961ee7400686d321c6fff637b14d2e4465a41b1d.png" alt="Pasted image 20261105211933" loading="lazy" style="display:block;margin:1em auto;max-width:100%;height:auto;"></p>]]></content>
+        <content type="html"><![CDATA[<h1 id="复合属性-composite-attribute">复合属性 Composite Attribute</h1><p>假设我们还要记录学生的地址:</p><p>如果我们按照按省、市、区分别查询，那么我们可以把“地址”拆成三个部分:</p><p><strong>地址是一个属性, 但是它内部还有可以分别使用的组成部分</strong>这样的属性就叫复合属性</p><p>复合属性和多值属性的区别</p><ul><li><strong>复合属性 CompositeAttribute</strong>：填写一个地址时，要分别填写省、市、区。它们合起来描述<strong>同一个地址</strong>。</li><li><strong>多值属性 Multi-valuedAttribute</strong>：填写电话号码时，可以填写号码 A、号码B。它们是<strong>两个完整的电话号码</strong></li></ul><p>在 ER 图中复合属性是通过一个椭圆连接各组成部分的椭圆来表示的</p><p><img src="https://img.sarzn.xyz:56081/2026/11/24/8c0ab063611bc5f686d54577961ee7400686d321c6fff637b14d2e4465a41b1d.png" alt="Pasted image 20261105211933" loading="lazy" style="display:block;margin:1em auto;max-width:100%;height:auto;"></p>]]></content>
       
       
       <categories>
